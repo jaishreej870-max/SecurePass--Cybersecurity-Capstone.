@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecurePass | Password Security</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛡️ SecurePass</h1>
+    <p>Password Security Dashboard</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Password Strength Checker</h2>
+      <p>Enter a password to check its strength.</p>
+
+      <input type="password" id="password"
+        placeholder="Enter your password"
+        autocomplete="off">
+
+      <button id="checkBtn">Check Password</button>
+
+      <div class="result">
+        <h3 id="strength">Not checked</h3>
+        <div class="bar">
+          <div id="barFill"></div>
+        </div>
+        <ul id="feedback"></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Strong Password Generator</h2>
+      <label for="length">Password length</label>
+      <input type="number" id="length"
+        value="16" min="8" max="64">
+
+      <button id="generateBtn">Generate Password</button>
+
+      <input type="text" id="generated"
+        placeholder="Generated password"
+        readonly>
+
+      <button id="copyBtn">Copy Password</button>
+      <p id="copyStatus"></p>
+    </section>
+
+    <section class="card">
+      <h2>Security Tips</h2>
+      <ul>
+        <li>Use at least 12 characters.</li>
+        <li>Combine uppercase and lowercase letters.</li>
+        <li>Include numbers and symbols.</li>
+        <li>Never reuse passwords.</li>
+        <li>Enable two-factor authentication.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>SecurePass | Cybersecurity Capstone Project</p>
+    <p>Protect your digital identity.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
